@@ -1,0 +1,37 @@
+time,event_id,account,logon_type,source_ip,result
+2026-12-21 02:14:05,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:09,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:15,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:18,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:21,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:24,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:29,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:32,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:36,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:39,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:42,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:48,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:54,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:14:57,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:15:01,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:07,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:10,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:13,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:15:16,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:19,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:24,4625,administrator,10,203.0.113.45,Bad password
+2026-12-21 02:15:28,4625,admin,10,203.0.113.45,Bad password
+2026-12-21 02:15:33,4624,administrator,10,203.0.113.45,Success
+2026-12-21 02:16:12,4672,administrator,10,203.0.113.45,Special privileges assigned
+2026-12-21 02:17:40,4720,svc_backup2,10,203.0.113.45,User account created
+2026-12-21 02:19:03,1102,administrator,10,203.0.113.45,Audit log cleared
+2026-12-21 08:55:12,4624,aya,2,10.0.0.15,Success
+2026-12-21 08:58:40,4624,karim,3,10.0.0.22,Success
+2026-12-21 09:02:05,4624,sara,2,10.0.0.31,Success
+2026-12-21 09:07:31,4624,youssef,3,10.0.0.40,Success
+2026-12-21 09:15:02,4624,aya,2,10.0.0.15,Success
+2026-12-21 09:31:48,4624,karim,3,10.0.0.22,Success
+2026-12-21 09:40:03,4625,sara,2,10.0.0.31,Bad password
+2026-12-21 09:40:15,4624,sara,2,10.0.0.31,Success
+2026-12-21 10:04:09,4624,sara,2,10.0.0.31,Success
+2026-12-21 10:22:17,4624,youssef,3,10.0.0.40,Success
